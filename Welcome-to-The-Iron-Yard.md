@@ -12,12 +12,19 @@ If a student engages in harassing behavior, the Academy may take any action it d
 
 ### David Rogers ([schedule](https://calendly.com/al-the-x/get-help))
 
+While also a long-time freelancer and full-stack developer, David really loves teaching. He helped design and teach the Web Development AS program for Valencia College, authored the _Shaping Up with Angular JS_ course for Code School, and is writing additional curriculum for more advanced students. 
+
+Originally from Charleston, SC, he attended Clemson University and spent several years in Greenville, although long before the Iron Yard emerged. He may be a Durham transplant, but -- like many other invasive species -- has become deeply rooted since being introduced. He leads monthly user groups, speaks at local tech conferences, and mentors others in his spare time. You can find him online by his unique pseudonym 'AL the X' and IRL by his penchant for haberdashery.
+
 * github: [@al-the-x](https://github.com/al-the-x)
 * twitter: [@al_the_x](https://twitter.com/al_the_x)
 * linkedin: https://linkedin.com/in/althex
 * other: http://al-the-x.me
 
 ### Kelly Murray ([schedule](https://calendly.com/kellytiy))
+ 
+Kelly recently returned from a stint in San Francisco’s tech scene to become Durham’s first Assistant Instructor. She’s passionate about tech, education, and coding literacy, and believes all three can make the world a better place. When she’s not bathed in the glow of a monitor, she’s spending too much time gaming, blogging, or deciding what her superhero name would be just in case she ever wakes up with super strength.
+
 * github: [@kellymurray](https://github.com/kellymurray)
 * twitter: [@kellyemm](https://twitter.com/kellyemm)
 
