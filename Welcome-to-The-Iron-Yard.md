@@ -8,8 +8,8 @@
 * other: [@al_the_x](http://al-the-x.me)
 
 ### Kelly Murray ([schedule](https://calendly.com/kellytiy))
-
-> Fill in your own details... ;)
+* github: [@kellymurray](https://github.com/kellymurray)
+* twitter: [@kellyemm](https://twitter.com/kellyemm)
 
 ### Instructor Office Hours
 
