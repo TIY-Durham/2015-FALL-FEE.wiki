@@ -1,3 +1,13 @@
+## Rules of Conduct
+
+The Academy is dedicated to providing a harassment-free educational experience for everyone, regardless of gender, sexual orientation, disability, physical appearance, body size, race, or religion. The Academy does not tolerate harassment of students in any form. Sexual language and imagery is not appropriate for any Academy venue. A student violating these rules may be sanctioned or expelled at
+the discretion of the Academy.
+
+Harassment includes offensive verbal comments related to gender, sexual orientation, disability, physical appearance, body size, race, religion, sexual images in public spaces, deliberate intimidation, stalking, following, harassing photography or recording, sustained disruption of lectures or other events, inappropriate physical contact, and unwelcome sexual attention. Students asked to stop any
+harassing behavior are expected to comply immediately.
+
+If a student engages in harassing behavior, the Academy may take any action it deems appropriate, including warning the offender or expulsion from the Academy. If you are being harassed, notice that someone else is being harassed, or have any other concerns, please contact a member of the Academy staff immediately.
+
 ## Your Instructors
 
 ### David Rogers ([schedule](https://calendly.com/al-the-x/get-help))
@@ -5,7 +15,7 @@
 * github: [@al-the-x](https://github.com/al-the-x)
 * twitter: [@al_the_x](https://twitter.com/al_the_x)
 * linkedin: https://linkedin.com/in/althex
-* other: [@al_the_x](http://al-the-x.me)
+* other: http://al-the-x.me
 
 ### Kelly Murray ([schedule](https://calendly.com/kellytiy))
 * github: [@kellymurray](https://github.com/kellymurray)
@@ -53,23 +63,28 @@ We will have ongoing discussions with anyone falling behind to determine the app
 
 However, we understand that conflicts arise. Just talk to us and let us know what’s going on as early as possible so we can make sure you are keeping up with the course and getting your work done. You will not be allowed to make-up any of the missed attendance.
 
+#### Holidays
+
+The Iron Yard observes the following holidays. Class will not meet on these days:
+
+* New Year’s Day
+* Martin Luther King’s Birthday
+* Memorial Day
+* Independence Day
+* Labor Day
+* Thanksgiving Day
+* Friday after Thanksgiving
+* Christmas Day
+
+If you observe additional holidays and have concerns about the potential impact on your experience, please contact the campus director and your instructor.
+
 ### Graduation Requirements
 
 Students understand that in order to graduate from the program and to receive a **Certificate of Completion**, they must successfully complete the required number of scheduled clock hours as specified in the catalog and on the **Student Enrollment Agreement**, satisfactorily pass assignments and satisfy all financial obligations to the School.
 
-### Certificate of Completion
+#### Final Project Requirements
 
-When you complete the program, and have satisfied all assignment requirements, we will award you a **Certificate of Completion**. It not only looks awesome on your wall or resume, but also can open the door to several career opportunities. The certificate, unfortunately, doesn’t come with magic powers or the ability to certify that you are anything more than an Iron Yard superstar.
-
-### Rules of Conduct
-
-The Academy is dedicated to providing a harassment-free educational experience for everyone, regardless of gender, sexual orientation, disability, physical appearance, body size, race, or religion. The Academy does not tolerate harassment of students in any form. Sexual language and imagery is not appropriate for any Academy venue. A student violating these rules may be sanctioned or expelled at
-the discretion of the Academy.
-
-Harassment includes offensive verbal comments related to gender, sexual orientation, disability, physical appearance, body size, race, religion, sexual images in public spaces, deliberate intimidation, stalking, following, harassing photography or recording, sustained disruption of lectures or other events, inappropriate physical contact, and unwelcome sexual attention. Students asked to stop any
-harassing behavior are expected to comply immediately.
-
-If a student engages in harassing behavior, the Academy may take any action it deems appropriate, including warning the offender or expulsion from the Academy. If you are being harassed, notice that someone else is being harassed, or have any other concerns, please contact a member of the Academy staff immediately.
+> Coming soon... (Don't worry about this yet.)
 
 ## Complaints
 
