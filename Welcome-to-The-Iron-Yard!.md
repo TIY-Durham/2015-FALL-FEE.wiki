@@ -1,5 +1,3 @@
-# Welcome to The Iron Yard!
-
 ## Your Instructors:
 
 ### David Rogers ([schedule](https://calendly.com/al-the-x/get-help))
