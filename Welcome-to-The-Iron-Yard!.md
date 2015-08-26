@@ -1,4 +1,4 @@
-## Your Instructors:
+## Your Instructors
 
 ### David Rogers ([schedule](https://calendly.com/al-the-x/get-help))
 
@@ -10,6 +10,12 @@
 ### Kelly Murray ([schedule](https://calendly.com/kellytiy))
 
 > Fill in your own details... ;)
+
+### Instructor Office Hours
+
+Instructors are generally available during the lab hours noted in the daily schedule, however responsibilities outside of classroom activities may reduce that availability. During office hours your instructors will be available to help you in person. You may be able to ask questions via Slack outside these times, but there’s no guarantee. If you'd like to schedule a dedicated session with one of your instructors, please use the **schedule** links provided.
+
+Please ask questions, but keep in mind that un-researched questions will likely be ignored or at best redirected towards research. When you ask a question, be prepared to present the research materials that you've gathered and your thoughts on those materials. Come to your instructors in pairs or groups whenever possible.
 
 ## Who is a good student?
 
