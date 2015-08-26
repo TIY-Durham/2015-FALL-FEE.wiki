@@ -1,1 +1,4 @@
-Welcome to the 2015-FALL-FEE wiki!
+* Start by reading [[Welcome to The Iron Yard]]
+* [Need some help?](Welcome-to-the-Iron-Yard#your-instructors)
+* Looking for [the Parking Lot](Parking-Lot) or [the Course Timeline](Course-Timeline)?
+* Maybe you want to hold a [Retrospective](Retrospectives)?
