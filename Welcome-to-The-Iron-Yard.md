@@ -27,6 +27,7 @@ Kelly recently returned from a stint in San Francisco’s tech scene to become D
 
 * github: [@kellymurray](https://github.com/kellymurray)
 * twitter: [@kellyemm](https://twitter.com/kellyemm)
+* linkedin: [Kelly Murray](https://www.linkedin.com/pub/kelly-murray/96/538/83b)
 
 ### Instructor Office Hours
 
