@@ -1,0 +1,1 @@
+[This section will contain a broken-down, layman's terms version of the Assignments section of the Wiki. The point of this assignment is to teach myself how to properly set up and submit assignments.  I also need help becoming more organized, so perhaps there will be a section on that too (with JR Worley as a guest columnist). Expect humor along the way.]
