@@ -6,3 +6,49 @@ This is [a wiki](http://en.wikipedia.org/wiki/Wiki), essentially a set of connec
 * Fuzzy on your [Assignments](About-Assignments) or just [need some help](Welcome-to-the-Iron-Yard#your-instructors)?
 * Looking for [the Parking Lot](Parking-Lot) or [the Course Timeline](Course-Timeline)?
 * Maybe you want to hold a [Retrospective](Retrospectives)?
+
+### 1-on-1 Schedule for Week 3
+
+#### David
+
+##### Monday
+
+* David White
+* Terry Calhoun
+
+##### Tuesday
+
+* Rosa Lopez Sanchez
+* J.R. Worley
+
+##### Wednesday
+
+* Emily Pakes
+* Karlo Eleuterio
+
+##### Thursday
+
+* Shay Hall
+* Camille Mauban
+
+#### Kelly
+
+##### Monday
+
+* Jeremy Rist
+* Nicky Cadavillo
+
+##### Tuesday
+
+* Jonathan Creasman
+* Lacey Rice
+
+##### Wednesday
+
+* Jasmine Baik
+* Kristine Erickson
+
+##### Thursday
+
+* Matt Oliverio
+* Eric Quayson
