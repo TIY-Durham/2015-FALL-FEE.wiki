@@ -11,20 +11,22 @@ Create a folder called ‘TIY-Assignments’ in Users/Yournamehere/
 ^That’s your home directory. 
 Save all your assignments in this same place, for each one. This will save you sooooo much trouble when you’re trying to turn stuff in. 
 
-_How should I turn in my Assignment?
+_How should I turn in my Assignment?_
 
-These are the bare minimal instructions you should follow for every assignment. Additional instructions or direction may be provided in the assignment file [Read: the part the instructor puts in TIY-Durham/2015-FALL-FEE), but always ensure that you follow these steps:
+_These are the bare minimal instructions you should follow for every assignment. Additional instructions or direction may be provided in the assignment file [Read: the part the instructor puts in TIY-Durham/2015-FALL-FEE), but always ensure that you follow these steps:_
 
- Work In Progress (WIP) Issue in the class repository for every assignment
-Name it according to the assignment name with your name appended, e.g. 00 -- Brace Yourself -- David Rogers
+_Work In Progress (WIP) Issue in the class repository for every assignment
+Name it according to the assignment name with your name appended, e.g. 00 -- Brace Yourself -- David Rogers_
 
-Copy and paste the task list (i.e. check boxes) provided in the assignment file as the description of your WIP Issue 
+_Copy and paste the task list (i.e. check boxes) provided in the assignment file as the description of your WIP Issue_
 
-Fill in more details! You will be expected to break down larger tasks into smaller ones; if you're daunted by a large task, break it down!_
+_Fill in more details! You will be expected to break down larger tasks into smaller ones; if you're daunted by a large task, break it down!_
 
 Dave says, "Estimate the complexity, difficulty, and risk of each major piece of the assignment with T-shirt sizes: Small (S), Medium (M), Large (L), Extra Large (XL)”
+
 Kelly says, “Go down the list from top to bottom”
-I say, “Do the parts you need help from classmates with before you go home. Then fill in the other stuff while your begrudging/currently neglected significant other sleeps.”
+
+I say, “Do the parts you need help from classmates with before you go home. Then fill in the other stuff while your neglected significant other sleeps.”
 
 Helpful Hint: Remember, this is all about learning how you learn and doing those things that will help you get the most out of it. You paid $12,000 and 3 months of your life for this. Never care what anyone thinks, when it comes to asking questions or needing help. You do you, boo. 
 
@@ -38,11 +40,13 @@ pwd
 This should show you everything in the current directory. Hopefully your stuff is showing up here, as it's being saved in tiy-assignments.  We'll see why in a moment. 
 
 
-_Check off tasks as you finish to demonstrate progress; But make sure you’re cross-referencing it with the assignment instructions  on the TIY-Durham/2015-FALL-FEE repository. Sometimes, stuff looks crazy and is totally not matching up. Always good to double check. I recommend keeping a browser tab open with TIY-Durham/2015-FALL-FEE with the assignment instructions, and another one open with the yourgithubusername/TIY-Assignments/07—Your Name checklist.
+_Check off tasks as you finish to demonstrate progress; But make sure you’re cross-referencing it with the assignment instructions  on the TIY-Durham/2015-FALL-FEE repository. Sometimes, stuff looks crazy and is totally not matching up. Always good to double check. I recommend keeping a browser tab open with TIY-Durham/2015-FALL-FEE with the assignment instructions, and another one open with the yourgithubusername/TIY-Assignments/07—Your Name checklist._
 
-Note the progress bar in the Issues list Here’s the fun part! You click on issues at the top of the page. You’ll see open issues you have. (Remember “issues” is the WIP Issue Dave mentions. This just means you clicked on TIY-Durham/2015-FALL-FEE and then the issues icon (little ! mark) and Created a new issue.) From Issues, you can see your progress on the assignments. These correspond to the checkboxes you’ve marked off.
+_Note the progress bar in the Issues list_
 
-Create a new Work In Progress (WIP) Branch for the assignment in each repository that you'll be working. Ok, so we’re always navigating to yourgithubusername/TIY-Assignments to create the branch. Creating a branch just means you click the button that says Branch:Master (this will expand it downward and give you a place to type your new repo). Then you type the new repo for the assignment, based on the name of the day’s assignment from TIY-Durham/2015-FALL-FEE_
+Here’s the fun part! You click on issues at the top of the page. You’ll see open issues you have. (Remember “issues” is the WIP Issue Dave mentions. This just means you clicked on TIY-Durham/2015-FALL-FEE and then the issues icon (little ! mark) and Created a new issue.) From Issues, you can see your progress on the assignments. These correspond to the checkboxes you’ve marked off.
+
+_Create a new Work In Progress (WIP) Branch for the assignment in each repository that you'll be working. Ok, so we’re always navigating to yourgithubusername/TIY-Assignments to create the branch. Creating a branch just means you click the button that says Branch:Master (this will expand it downward and give you a place to type your new repo). Then you type the new repo for the assignment, based on the name of the day’s assignment from TIY-Durham/2015-FALL-FEE_
 
 Helpful Hint: Don’t change the file names. It’s equivalent to deleting things, as far as GitHub is concerned. Why? Because then Octocat can’t locate your file. 
 
