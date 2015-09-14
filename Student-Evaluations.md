@@ -1,8 +1,8 @@
 Throughout the cohort, your Instructors will be completing biweekly evaluation surveys for each student and delivering them to your Campus Director for review with you on an individual basis. Your evaluation will be scored hollistically with the following scale:
 
-* **Must Improve (RED)** -- The student has not met the minimum level of expectations for the program and _must demonstrate improvement_ by the next evaluation period.
-* **Needs Improvement (ORANGE)** -- The student meets _some_ level of minimum expectations but should seek additional improvement before the next evaluation.
-* **Satisfactory (GREEN)** -- The student meets nominal expectations for the program and should continue applying effort.
+* **Must Improve (RED)** -- Red means your instructor has serious concerns about your progress. You're not even _starting_ assignments, your comprehension has seen little to no improvement since the last assessment, or you seem to have lost engagement in the class. Your progress has reached the point that there is a serious question of whether you will be able to complete the course on time.
+* **Needs Improvement (ORANGE)** -- Orange means you're doing ok, but the instructor has some concerns about your progress. You may be leaving a lot of work uncompleted, you might not be putting in a level of effort that will let you finish the course, or the instructor is worried that your level of comprehension is below where it should be. Instructor comments will explain specific concerns and areas that need to be addressed.
+* **Satisfactory (GREEN)** -- Green means your instructor is fully satisfied with your progress since the last evaluation, but _not_ that no room exists for improvement. Rather, you are making the progress expected, and you're on track to complete the course.
 
 To generate these scores, the following areas of evaluation are considered, rated on a scale of 1 to 4 with 4 being the maximum. Optionally, your Instructor may provide an indication of trending velocity with :+1: or :-1: badges.
 
@@ -34,4 +34,3 @@ Comprehension refers to the degree to which you demonstrate that you understand 
 1. Does your participation in in-class activities demonstrate comprehension or do you stumble over key concepts and drills?
 2. Have you attempted or completed the key portions of the homework assignments? Have you done so successfully?
 3. Have you attempted to explain the key concepts covered to another student in the cohort, even outside of your class?
-
