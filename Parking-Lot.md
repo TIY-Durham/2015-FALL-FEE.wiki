@@ -1,6 +1,15 @@
 > Topics that we've already covered, the Rear View Mirror...
 
+### September 14, 2015
+
+* Lists and Dictionaries
+* The DOM 
+* JavaScript Events
+* Git & GitHub: push, pull, merge conflicts
+* Browser Sync
+
 ### September 08, 2015
+
 * What are the four primitive types?
 * What are the 2 container types?
 * What 3 things does a function have?
