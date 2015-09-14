@@ -7,6 +7,9 @@
 * JavaScript Events
 * Git & GitHub: push, pull, merge conflicts
 * Browser Sync
+* Command Line
+* Basics of JavaScript
+* JavaScript Syntax
 
 ### September 08, 2015
 
