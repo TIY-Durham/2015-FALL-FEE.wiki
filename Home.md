@@ -7,48 +7,47 @@ This is [a wiki](http://en.wikipedia.org/wiki/Wiki), essentially a set of connec
 * Looking for [the Parking Lot](Parking-Lot) or [the Course Timeline](Course-Timeline)?
 * Maybe you want to hold a [Retrospective](Retrospectives)?
 
-### 1-on-1 Schedule for Week 3
+### 1-on-1 Schedule for This Week
 
-#### David
+### David
 
-##### Monday
+#### Monday
 
-* David White
-* Terry Calhoun
+Jeremy Rist
+Nicky Cadavillo
 
-##### Tuesday
+#### Tuesday
 
-* Rosa Lopez Sanchez
-* J.R. Worley
+Jonathan Creasman
+Lacey Rice
 
-##### Wednesday
+#### Wednesday
 
-* Emily Pakes
-* Karlo Eleuterio
+Jasmine Baik
+Kristine Erickson
 
-##### Thursday
+#### Thursday
 
-* Shay Hall
-* Camille Mauban
+Matt Oliverio
+Eric Quayson
 
-#### Kelly
+### Kelly
 
-##### Monday
+#### Monday
 
-* Jeremy Rist
-* Nicky Cadavillo
+David White
+Terry Calhoun
 
-##### Tuesday
+#### Tuesday
 
-* Jonathan Creasman
-* Lacey Rice
+Rosa Lopez Sanchez
+J.R. Worley
 
-##### Wednesday
+#### Wednesday
 
-* Jasmine Baik
-* Kristine Erickson
+Karlo Eleuterio
 
-##### Thursday
+#### Thursday
 
-* Matt Oliverio
-* Eric Quayson
+Shay Hall
+Camille Mauban
