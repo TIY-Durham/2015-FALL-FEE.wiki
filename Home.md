@@ -14,6 +14,7 @@ This is [a wiki](http://en.wikipedia.org/wiki/Wiki), essentially a set of connec
 #### Monday
 
 Jeremy Rist
+
 Camille Mauban
 
 #### Tuesday
@@ -32,6 +33,8 @@ Kristine Erickson
 
 Eric Quayson
 
+Shay Hall
+
 ### Kelly
 
 #### Monday
@@ -47,7 +50,3 @@ Rosa Lopez Sanchez
 #### Wednesday
 
 Karlo Eleuterio
-
-#### Thursday
-
-Shay Hall
