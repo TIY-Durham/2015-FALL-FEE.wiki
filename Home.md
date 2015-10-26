@@ -18,16 +18,17 @@ Jeremy Rist
 #### Tuesday
 
 Jonathan Creasman
+
 Lacey Rice
 
 #### Wednesday
 
 Jasmine Baik
+
 Kristine Erickson
 
 #### Thursday
 
-Matt Oliverio
 Eric Quayson
 
 ### Kelly
@@ -35,6 +36,7 @@ Eric Quayson
 #### Monday
 
 David White
+
 Terry Calhoun
 
 #### Tuesday
@@ -48,4 +50,5 @@ Karlo Eleuterio
 #### Thursday
 
 Shay Hall
+
 Camille Mauban
