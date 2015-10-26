@@ -14,6 +14,7 @@ This is [a wiki](http://en.wikipedia.org/wiki/Wiki), essentially a set of connec
 #### Monday
 
 Jeremy Rist
+Camille Mauban
 
 #### Tuesday
 
@@ -50,5 +51,3 @@ Karlo Eleuterio
 #### Thursday
 
 Shay Hall
-
-Camille Mauban
