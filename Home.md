@@ -7,14 +7,13 @@ This is [a wiki](http://en.wikipedia.org/wiki/Wiki), essentially a set of connec
 * Looking for [the Parking Lot](Parking-Lot) or [the Course Timeline](Course-Timeline)?
 * Maybe you want to hold a [Retrospective](Retrospectives)?
 
-### 1-on-1 Schedule for This Week
+### 1-on-1 Schedule for 10/26/2015
 
 ### David
 
 #### Monday
 
 Jeremy Rist
-Nicky Cadavillo
 
 #### Tuesday
 
@@ -41,7 +40,6 @@ Terry Calhoun
 #### Tuesday
 
 Rosa Lopez Sanchez
-J.R. Worley
 
 #### Wednesday
 
